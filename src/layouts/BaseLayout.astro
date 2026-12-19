@@ -5,12 +5,16 @@ import Footer from '../components/Footer.astro';
 interface Props {
   title?: string;
   description?: string;
+  noindex?: boolean;
 }
 
 const { 
   title = "LearnLoom - Global STEAM Education Program", 
-  description = "Personalized 1-on-1 STEAM education program for students globally. LearnLoom helps students build confidence and excel in Maths, English, and Science. Book your free demo!" 
+  description = "Personalized 1-on-1 STEAM education program for students globally. LearnLoom helps students build confidence and excel in Maths, English, and Science. Book your free demo!",
+  noindex = false,
 } = Astro.props;
+
+const isChristmasPage = Astro.url.pathname.includes('/christmas-drawing-2026');
 ---
 
 <!DOCTYPE html>
@@ -20,6 +24,7 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="facebook-domain-verification" content="sj0hnvhnlorgcjkfx08p21smhyhuuy" />
     <title>{title}</title>
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     
     <!-- Google Tag & Meta Pixel Lazy Loader -->
     <script is:inline>
@@ -202,6 +207,33 @@ const {
     </style>
   </head>
   <body class="text-slate-800 min-h-screen flex flex-col antialiased">
+    {!isChristmasPage && (
+      <div
+        id="christmas-announcement-bar"
+        class="bg-gradient-to-r from-[#0b5c34] via-[#b91c1c] to-[#0b5c34] text-white text-xs sm:text-sm py-2 px-4 shadow-sm"
+      >
+        <div class="container mx-auto flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-center">
+          <span class="font-semibold tracking-wide">
+            <span aria-hidden="true">🎄</span> Christmas Drawing Competition 2026 <span class="hidden sm:inline">(Ages 6–11, FREE)</span> — Closes 27 Dec GMT
+          </span>
+          <a
+            href="/christmas-drawing-2026"
+            class="inline-flex items-center gap-1 rounded-full bg-[#facc15] hover:bg-[#fde047] text-[#451a03] font-bold text-xs px-3.5 py-1 shadow-sm transition-colors whitespace-nowrap"
+          >
+            Register Now <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <script is:inline>
+          (function () {
+            if (Date.now() > Date.parse('2026-12-27T23:59:59Z')) {
+              var bar = document.getElementById('christmas-announcement-bar');
+              if (bar) bar.style.display = 'none';
+            }
+          })();
+        </script>
+      </div>
+    )}
+
     <!-- Navigation Header -->
     <Header />
 

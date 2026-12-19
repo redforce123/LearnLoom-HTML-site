@@ -1,0 +1,211 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+/**
+ * Paste your new Fillout form ID here (the short ID in your Fillout URL/embed code,
+ * e.g. from https://forms.fillout.com/t/XXXXXXXXXX -> 'XXXXXXXXXX').
+ */
+const FILLOUT_FORM_ID = 'nxsRYa5AKwus';
+
+// Hard UK cutoff: 27 Dec 2026, 11:59:59 PM GMT (UTC+0)
+const DEADLINE_ISO = '2026-12-27T23:59:59Z';
+---
+
+<BaseLayout
+  title="Christmas Drawing Competition 2026 — TMA Families & LearnLoom"
+  description="Parental consent and official registration form for the TMA Families & LearnLoom Christmas Drawing Competition 2026. Free entry for ages 6–11. Deadline: 27 Dec 2026, 11:59 PM GMT (UK)."
+  noindex={true}
+>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <section class="relative flex-grow bg-[#fffdf0] pb-16 overflow-x-clip">
+    <!-- Festive String-Light Bar -->
+    <div class="w-full h-11 bg-[#0b5c34] relative flex items-center justify-center overflow-hidden shadow-md">
+      <div class="absolute top-3 left-0 right-0 h-px bg-black/25"></div>
+      <div class="flex items-center justify-around w-full max-w-4xl px-4 z-10" aria-hidden="true">
+        <span class="light-bulb bg-[#ef4444]"></span>
+        <span class="light-bulb bg-[#facc15]"></span>
+        <span class="light-bulb bg-[#38bdf8]"></span>
+        <span class="light-bulb bg-[#34d399]"></span>
+        <span class="light-bulb bg-[#f472b6]"></span>
+        <span class="light-bulb bg-[#facc15]"></span>
+        <span class="light-bulb bg-[#ef4444]"></span>
+        <span class="light-bulb bg-[#38bdf8]"></span>
+        <span class="light-bulb bg-[#34d399]"></span>
+        <span class="light-bulb bg-[#facc15]"></span>
+        <span class="light-bulb bg-[#f472b6]"></span>
+        <span class="light-bulb bg-[#ef4444]"></span>
+      </div>
+    </div>
+
+    <!-- Subtle Decorative Sparkles -->
+    <div class="pointer-events-none select-none hidden md:block absolute top-24 left-[8%] text-sky-300/70 text-5xl font-light" aria-hidden="true">✳</div>
+    <div class="pointer-events-none select-none hidden md:block absolute top-56 right-[8%] text-amber-300/80 text-5xl font-light" aria-hidden="true">✳</div>
+    <div class="pointer-events-none select-none hidden lg:block absolute bottom-44 left-[6%] text-rose-200/80 text-4xl" aria-hidden="true">❄</div>
+    <div class="pointer-events-none select-none hidden lg:block absolute bottom-72 right-[7%] text-emerald-200/80 text-4xl" aria-hidden="true">❄</div>
+
+    <div class="relative max-w-[780px] mx-auto px-4 pt-8">
+      <!-- Hero Banner Card -->
+      <div class="rounded-3xl overflow-hidden shadow-xl shadow-amber-900/10 border border-amber-100/80 bg-white mb-7">
+        <div class="bg-gradient-to-br from-[#dc2626] via-[#c81e24] to-[#991b1b] px-6 sm:px-10 py-9 text-center text-white">
+          <div class="inline-flex items-center px-4 py-1 rounded-full bg-white text-[#c81e24] text-[11px] font-bold tracking-wider uppercase shadow-sm mb-4">
+            TMA Families &amp; LearnLoom
+          </div>
+          <h1 class="font-fredoka text-2xl sm:text-4xl font-bold leading-tight tracking-tight mb-2">
+            TMA Families &amp; LearnLoom — Christmas Drawing Competition 2026
+          </h1>
+          <p class="text-white/95 text-sm sm:text-base font-medium mb-5">
+            Parental Consent &amp; Official Registration Form
+          </p>
+          <div class="inline-flex items-center gap-2 bg-[#facc15] text-[#451a03] px-5 py-2 rounded-full text-sm font-bold shadow-md">
+            <span aria-hidden="true">🎨</span>
+            <span>Theme: “My Magical Christmas”</span>
+          </div>
+        </div>
+
+        <!-- Event Info Strip -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-slate-100 bg-white px-4 py-4 text-xs sm:text-sm">
+          <div class="flex items-center justify-center gap-2.5 py-2 sm:py-0 px-2">
+            <span class="w-8 h-8 rounded-full bg-rose-50 text-rose-600 flex items-center justify-center flex-shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </span>
+            <div class="leading-tight">
+              <span class="text-slate-600">Deadline:</span>
+              <span class="font-bold text-rose-600 block">27 Dec 2026, 11:59 PM GMT</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-center gap-2.5 py-2 sm:py-0 px-2">
+            <span class="w-8 h-8 rounded-full bg-emerald-50 text-emerald-700 flex items-center justify-center flex-shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4z"></path>
+                <path d="M17 5h3v2a3 3 0 01-3 3M7 5H4v2a3 3 0 003 3"></path>
+              </svg>
+            </span>
+            <div class="leading-tight">
+              <span class="text-slate-600">Winners &amp; Prizes:</span>
+              <span class="font-bold text-emerald-700 block">2 Jan 2027</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-center gap-2 py-2 sm:py-0 px-2">
+            <span class="text-emerald-700 font-extrabold text-sm tracking-wide">★ FREE ENTRY</span>
+          </div>
+        </div>
+
+        <!-- Live UK Countdown Strip (populated by JS) -->
+        <div id="countdown-strip" class="hidden border-t border-amber-100 bg-amber-50/70 px-4 py-2 text-center text-xs font-semibold text-amber-900"></div>
+      </div>
+
+      <!-- Closed State Card (auto-shown after 27 Dec 2026 23:59:59 GMT) -->
+      <div id="closed-state" class="hidden bg-white rounded-3xl shadow-lg border border-amber-100 p-8 sm:p-10 text-center">
+        <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center text-2xl" aria-hidden="true">🎄</div>
+        <h2 class="font-fredoka text-2xl font-bold text-slate-900 mb-2">Registrations Are Now Closed</h2>
+        <p class="text-slate-600 text-sm sm:text-base max-w-md mx-auto mb-5 leading-relaxed">
+          Thank you for the wonderful response! Entries closed on <strong>27 Dec 2026 at 11:59 PM GMT (UK time)</strong>.
+          Winners and prizes will be announced on <strong>2 Jan 2027</strong>.
+        </p>
+        <a
+          href="/"
+          class="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-[#FF2E93] to-[#EA0264] text-white font-bold text-sm px-7 py-3 shadow-md hover:shadow-lg transition-all"
+        >
+          Back to LearnLoom Home
+        </a>
+      </div>
+
+      <!-- Fillout Form Embed Wrapper -->
+      <div
+        id="fillout-wrapper"
+        class="bg-white rounded-3xl shadow-lg shadow-amber-900/5 border border-amber-100/80 overflow-hidden"
+        data-deadline={DEADLINE_ISO}
+      >
+        {FILLOUT_FORM_ID ? (
+          <div class="p-3 sm:p-6">
+            <div
+              style="width:100%;height:500px;"
+              data-fillout-id={FILLOUT_FORM_ID}
+              data-fillout-embed-type="standard"
+              data-fillout-inherit-parameters
+              data-fillout-dynamic-resize
+            ></div>
+            <script is:inline src="https://server.fillout.com/embed/v1/"></script>
+          </div>
+        ) : (
+          <div class="p-8 sm:p-10 text-center">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-2xl bg-amber-50 text-amber-700 flex items-center justify-center text-xl" aria-hidden="true">📋</div>
+            <h2 class="font-fredoka text-xl font-bold text-slate-900 mb-2">Fillout Form Ready to Connect</h2>
+            <p class="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+              Create your competition registration form in Fillout, then paste the form ID into
+              <code class="bg-slate-100 px-1.5 py-0.5 rounded text-slate-800 text-xs">FILLOUT_FORM_ID</code>
+              in <code class="bg-slate-100 px-1.5 py-0.5 rounded text-slate-800 text-xs">src/pages/christmas-drawing-2026.astro</code>.
+            </p>
+          </div>
+        )}
+
+        <div class="border-t border-slate-100 bg-slate-50/60 px-6 py-3 text-center text-xs text-slate-500">
+          By submitting this form, you acknowledge our
+          <a href="/PrivacyPolicy" class="text-[#EA0264] font-semibold underline hover:text-rose-700">Privacy Policy</a>.
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .font-fredoka {
+    font-family: 'Fredoka', 'Outfit', sans-serif;
+  }
+
+  .light-bulb {
+    width: 11px;
+    height: 11px;
+    border-radius: 9999px;
+    box-shadow: 0 0 10px 2px currentColor, 0 0 4px rgba(255, 255, 255, 0.7);
+    opacity: 0.95;
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const wrapper = document.getElementById('fillout-wrapper');
+    const closedState = document.getElementById('closed-state');
+    const countdownStrip = document.getElementById('countdown-strip');
+
+    if (!wrapper) return;
+    const deadlineMs = Date.parse(wrapper.dataset.deadline || '2026-12-27T23:59:59Z');
+
+    const updateDeadlineState = () => {
+      const remaining = deadlineMs - Date.now();
+      if (remaining <= 0) {
+        wrapper.classList.add('hidden');
+        closedState?.classList.remove('hidden');
+        countdownStrip?.classList.add('hidden');
+        return;
+      }
+
+      if (countdownStrip) {
+        const days = Math.floor(remaining / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((remaining / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((remaining / (1000 * 60)) % 60);
+        countdownStrip.textContent =
+          days > 0
+            ? `⏳ Entries close in ${days}d ${hours}h ${mins}m (UK time — 27 Dec 2026, 11:59 PM GMT)`
+            : `⏳ Final day! Entries close in ${hours}h ${mins}m (UK time — 27 Dec 2026, 11:59 PM GMT)`;
+        countdownStrip.classList.remove('hidden');
+      }
+    };
+
+    updateDeadlineState();
+    window.setInterval(updateDeadlineState, 60000);
+  });
+</script>
